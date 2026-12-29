@@ -2,7 +2,8 @@
 
 **An open source coding agent for the terminal.** Gambit reads and edits your code, runs commands, and hands work to other agents, with the model you choose. It is one program of less than 20 MB, for Linux, macOS and Windows.
 
-<img width="1760" alt="Gambit in a terminal: the start screen, a question and its answer, the model list and /context" src="docs/images/demo.webp" />
+<img width="1760" height="994" alt="image" src="https://github.com/user-attachments/assets/6a190eaf-b481-4908-bb92-ab9af1444548" />
+
 
 [![Blood](https://img.shields.io/badge/Blood-0.0.26-8a0303?labelColor=14151a)](https://github.com/anomalyco/blood)
 [![License](https://img.shields.io/github/license/gambit-agent/gambit?labelColor=14151a)](LICENSE)
